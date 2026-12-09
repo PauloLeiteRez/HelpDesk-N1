@@ -1,0 +1,318 @@
+
+/* Configuração geral da página */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f4f8;
+    margin: 0;
+    padding: 30px;
+    color: #263445;
+}
+
+/* Título principal */
+h1 {
+    color: #174a7e;
+    text-align: center;
+}
+
+/* Subtítulos */
+h2, h3 {
+    color: #23649b;
+}
+
+/* Formulário */
+form {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    max-width: 500px;
+    margin: 20px auto;
+}
+
+/* Campos de preenchimento */
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 8px;
+    margin-bottom: 15px;
+    border: 1px solid #cbd5e1;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+/* Botão */
+button {
+    background-color: #174a7e;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Efeito ao passar o mouse */
+button:hover {
+    background-color: #23649b;
+}
+
+/* ===== VISUAL MODERNO HELPDESK N1 ===== */
+
+body {
+    background: #08111f;
+    color: #e5edf8;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin: 0;
+    padding: 30px;
+}
+
+h1 {
+    color: #38bdf8;
+    text-align: center;
+    font-size: 36px;
+    letter-spacing: 2px;
+}
+
+h2, h3 {
+    color: #f1f5f9;
+}
+/* ===== FORMULARIO MODERNO ===== */
+
+form {
+    max-width: 650px;
+    margin: 30px auto;
+    padding: 30px;
+    background: #111e30;
+    border: 1px solid #263b55;
+    border-radius: 16px;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.35);
+}
+
+label {
+    display: block;
+    margin: 15px 0 8px;
+    color: #cbd5e1;
+    font-weight: 600;
+}
+
+input, select, textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 13px;
+    background: #08111f;
+    color: #e5edf8;
+    border: 1px solid #334b68;
+    border-radius: 9px;
+    font-size: 15px;
+}
+
+input:focus, select:focus, textarea:focus {
+    outline: none;
+    border-color: #38bdf8;
+    box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.15);
+}
+
+/* ===== LISTA DE CHAMADOS ===== */
+
+#listaChamados {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 0;
+    list-style: none;
+}
+
+#listaChamados li {
+    background: #111e30;
+    border: 1px solid #263b55;
+    border-radius: 14px;
+    padding: 18px;
+    margin-bottom: 14px;
+    color: #e5edf8;
+    line-height: 1.8;
+}
+
+#listaChamados button {
+    margin-left: 12px;
+}
+
+/* ===== NOVO PAINEL HELPDESK N1 ===== */
+
+.topo-painel {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto 35px;
+    padding: 20px 0;
+    border-bottom: 1px solid #263b55;
+}
+
+.topo-painel h1 {
+    text-align: left;
+    font-size: 28px;
+    margin: 0;
+    letter-spacing: 2px;
+}
+
+.topo-painel p {
+    color: #94a3b8;
+    font-size: 12px;
+    letter-spacing: 3px;
+    margin: 6px 0 0;
+}
+
+.status-sistema {
+    color: #34d399;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.boas-vindas {
+    max-width: 1200px;
+    margin: 0 auto 25px;
+}
+
+.boas-vindas h2 {
+    font-size: 28px;
+    margin-bottom: 8px;
+}
+
+.boas-vindas p {
+    color: #94a3b8;
+}
+
+.resumo-chamados {
+    max-width: 1200px;
+    margin: 0 auto 30px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+}
+
+.indicador {
+    background: #111e30;
+    border: 1px solid #263b55;
+    border-radius: 14px;
+    padding: 20px;
+}
+
+.indicador span {
+    display: block;
+    color: #94a3b8;
+    font-size: 13px;
+    margin-bottom: 10px;
+}
+
+.indicador strong {
+    color: #38bdf8;
+    font-size: 30px;
+}
+
+/* ===== LAYOUT PRINCIPAL ===== */
+
+.conteudo-principal {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    gap: 25px;
+    align-items: start;
+}
+
+.card-formulario,
+.card-chamados {
+    background: #111e30;
+    border: 1px solid #263b55;
+    border-radius: 16px;
+    padding: 25px;
+    min-width: 0;
+}
+
+.card-formulario h3,
+.card-chamados h3 {
+    color: #f1f5f9;
+    font-size: 21px;
+    margin-top: 0;
+}
+
+.card-formulario p,
+.card-chamados p {
+    color: #94a3b8;
+    font-size: 14px;
+}
+
+/* FORMULÁRIO À ESQUERDA */
+
+.card-formulario form {
+    max-width: none;
+    margin: 20px 0 0;
+    padding: 0;
+    background: transparent;
+    border: none;
+    box-shadow: none;
+}
+
+/* CHAMADOS À DIREITA */
+
+.card-chamados #listaChamados {
+    max-width: none;
+    margin: 20px 0 0;
+}
+
+/* ===== RESPONSIVIDADE ===== */
+
+@media (max-width: 900px) {
+
+    .resumo-chamados {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .conteudo-principal {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    body {
+        padding: 15px;
+    }
+
+    .topo-painel {
+        align-items: flex-start;
+        gap: 15px;
+        flex-direction: column;
+    }
+
+    .boas-vindas h2 {
+        font-size: 23px;
+    }
+
+    .resumo-chamados {
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+    }
+
+    .indicador {
+        padding: 14px;
+    }
+
+    .card-formulario,
+    .card-chamados {
+        padding: 18px;
+    }
+
+}
+
+/* Identificação visual dos chamados por status */
+
+.aberto {
+    border-left: 5px solid #2196f3;
+}
+
+.em-andamento {
+    border-left: 5px solid #ffc107;
+}
+
+.concluído {
+    border-left: 5px solid #4caf50;
+}

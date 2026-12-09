@@ -1,0 +1,106 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HelpDesk N1 - Sistema de Chamados</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- CABEÇALHO DO SISTEMA -->
+<header class="topo-painel">
+    <div>
+        <h1>HELPDESK N1</h1>
+        <p>TECH OPERATIONS CENTER</p>
+    </div>
+    <span class="status-sistema">● SISTEMA ONLINE</span>
+</header>
+
+<!-- TÍTULO PRINCIPAL -->
+<section class="boas-vindas">
+    <h2>Central de Atendimento</h2>
+    <p>Gerencie solicitações e acompanhe o suporte técnico.</p>
+</section>
+
+<!-- INDICADORES -->
+<section class="resumo-chamados">
+
+    <div class="indicador">
+        <span>Total de chamados</span>
+        <strong id="totalChamados">0</strong>
+    </div>
+
+    <div class="indicador">
+        <span>Chamados abertos</span>
+        <strong id="chamadosAbertos">0</strong>
+    </div>
+
+    <div class="indicador">
+        <span>Em andamento</span>
+        <strong id="chamadosAndamento">0</strong>
+    </div>
+
+    <div class="indicador">
+        <span>Concluídos</span>
+        <strong id="chamadosConcluidos">0</strong>
+    </div>
+
+</section>
+
+<!-- ÁREA PRINCIPAL EM DUAS COLUNAS -->
+<main class="conteudo-principal">
+
+    <!-- FORMULÁRIO À ESQUERDA -->
+    <section class="card-formulario">
+
+        <h3>Abertura de Chamado</h3>
+        <p>Preencha os dados da solicitação técnica.</p>
+
+        <form id="formChamado">
+
+            <label for="nome">Nome do solicitante:</label>
+            <input type="text" id="nome" name="nome"
+            placeholder="Digite seu nome" required>
+
+            <label for="email">E-mail:</label>
+            <input type="email" id="email" name="email"
+            placeholder="Digite seu e-mail" required>
+
+            <label for="categoria">Categoria:</label>
+            <select id="categoria" name="categoria" required>
+                <option value="">Selecione uma categoria</option>
+                <option value="Hardware">Hardware</option>
+                <option value="Software">Software</option>
+                <option value="Rede/Internet">Rede / Internet</option>
+                <option value="Impressora">Impressora</option>
+                <option value="Outros">Outros</option>
+            </select>
+
+            <label for="problema">Descrição do problema:</label>
+            <textarea id="problema" name="problema"
+            placeholder="Descreva o problema" required></textarea>
+
+            <button type="submit">Abrir Chamado</button>
+
+        </form>
+
+    </section>
+
+    <!-- CHAMADOS À DIREITA -->
+    <section class="card-chamados">
+
+        <h3>Chamados Registrados</h3>
+        <p>Acompanhe as solicitações de suporte.</p>
+
+        <ul id="listaChamados"></ul>
+
+    </section>
+
+</main>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
