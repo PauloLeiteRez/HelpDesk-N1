@@ -1,10 +1,12 @@
-# HelpDesk-N1 — Sistema de Gerenciamento de Chamados
+# HelpDesk-N1 — Sistema de Gerenciamento de Chamados Técnicos
 
 ## Sobre o projeto
 
-O HelpDesk-N1 é um projeto desenvolvido para simular uma Central de Atendimento de TI, permitindo o registro, acompanhamento e gerenciamento de chamados técnicos.
+O HelpDesk-N1 é um projeto desenvolvido para simular uma Central de Atendimento de TI, permitindo o registro e o acompanhamento de chamados técnicos.
 
-O objetivo é aplicar conhecimentos práticos de desenvolvimento web, programação Python, construção de APIs e organização de sistemas, utilizando como referência processos comuns do suporte técnico de primeiro nível (N1).
+O objetivo é aplicar conhecimentos práticos de desenvolvimento web, programação Python, construção de APIs REST e organização de sistemas, utilizando como referência atividades comuns do suporte técnico de primeiro nível (N1).
+
+O projeto possui uma interface web e uma API backend desenvolvidas separadamente, como parte do processo de aprendizagem.
 
 ## Tecnologias utilizadas
 
@@ -23,17 +25,24 @@ O objetivo é aplicar conhecimentos práticos de desenvolvimento web, programaç
 
 ## Funcionalidades
 
+### Interface web
 - Abertura de chamados técnicos.
 - Identificação do usuário e descrição do problema.
 - Classificação por categoria.
 - Controle de status dos chamados.
-- Armazenamento de chamados no navegador.
-- Cadastro e consulta de chamados pela API.
+- Armazenamento dos dados no navegador utilizando LocalStorage.
+
+### API backend
+- Cadastro de chamados técnicos.
+- Consulta de chamados.
 - Filtros por status e categoria.
 - Ordenação crescente e decrescente.
 - Paginação dos resultados.
-- Documentação interativa da API com Swagger.
-- Teste automatizado do backend.
+- Persistência de dados utilizando SQLite.
+- Documentação interativa com Swagger.
+- Teste automatizado com Pytest.
+
+**Observação:** a interface web e a API backend ainda funcionam de forma independente, sem integração entre elas.
 
 ## Estrutura do projeto
 
@@ -54,6 +63,7 @@ HelpDesk-N1/
 ├── tests/
 │   └── test_chamados.py
 ├── docs/
+│   └── arquitetura.md
 ├── .gitignore
 ├── index.html
 └── README.md
@@ -87,7 +97,7 @@ http://127.0.0.1:8000/docs
 
 ## Testes automatizados
 
-Para executar os testes do backend, utilize:
+Com o ambiente virtual ativado, execute:
 
 ```powershell
 py -m pytest
@@ -101,7 +111,7 @@ py -m pytest
 - Organizar o código em módulos.
 - Aplicar filtros, ordenação e paginação.
 - Realizar testes automatizados.
-- Utilizar ferramentas de desenvolvimento e documentação.
+- Utilizar Git e GitHub para controle de versão e publicação de projetos.
 
 ## Autor
 
