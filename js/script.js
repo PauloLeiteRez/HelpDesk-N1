@@ -85,47 +85,69 @@ function criarChamado(dadosFormulario) {
     };
 }
 // Exibir chamado na lista
+function atualizarBotaoStatus(botao, status) {
+    botao.textContent = "Status: " + status;
+
+    botao.className = "botao-status " +
+        status.toLowerCase()
+            .replace(" ", "-")
+            .replace("í", "i");
+}
 
 function exibirChamado(dadosChamado) {
     const novoChamado = document.createElement("li");
-const titulo = document.createElement("strong");
-titulo.textContent = `Chamado Nº ${dadosChamado.numero}`;
 
-novoChamado.appendChild(titulo);
-novoChamado.appendChild(document.createElement("br"));
+    const titulo = document.createElement("strong");
+    titulo.textContent = `Chamado Nº ${dadosChamado.numero}`;
 
-const informacoes = [
-    `Status: ${dadosChamado.status}`,
-    `Categoria: ${dadosChamado.categoria}`,
-    `Nome: ${dadosChamado.nome}`,
-    `E-mail: ${dadosChamado.email}`,
-    `Problema: ${dadosChamado.problema}`
-];
-
-informacoes.forEach(function(informacao) {
-    novoChamado.appendChild(document.createTextNode(informacao));
+    novoChamado.appendChild(titulo);
     novoChamado.appendChild(document.createElement("br"));
-});
+
+    const informacoes = [
+        `Status: ${dadosChamado.status}`,
+        `Categoria: ${dadosChamado.categoria}`,
+        `Nome: ${dadosChamado.nome}`,
+        `E-mail: ${dadosChamado.email}`,
+        `Problema: ${dadosChamado.problema}`
+    ];
+
+    informacoes.forEach(function(informacao) {
+        novoChamado.appendChild(document.createTextNode(informacao));
+        novoChamado.appendChild(document.createElement("br"));
+    });
 
     novoChamado.dataset.status = dadosChamado.status;
-    novoChamado.className = dadosChamado.status.toLowerCase().replace(" ", "-");
+
+    novoChamado.className = "chamado-item " +
+        dadosChamado.status
+            .toLowerCase()
+            .replace(" ", "-")
+            .replace("í", "i");
 
     const botaoStatus = document.createElement("button");
 
-    botaoStatus.textContent = "Status: " + dadosChamado.status;
+    atualizarBotaoStatus(botaoStatus, dadosChamado.status);
 
     novoChamado.appendChild(botaoStatus);
 
     botaoStatus.addEventListener("click", function() {
         if (dadosChamado.status === "ABERTO") {
-    dadosChamado.status = "EM ANDAMENTO";
-} else if (dadosChamado.status === "EM ANDAMENTO") {
-    dadosChamado.status = "CONCLUÍDO";
-} else {
-    return;
-}
+            dadosChamado.status = "EM ANDAMENTO";
+        } else if (dadosChamado.status === "EM ANDAMENTO") {
+            dadosChamado.status = "CONCLUÍDO";
+        } else {
+            return;
+        }
 
-        botaoStatus.textContent = "Status: " + dadosChamado.status;
+        novoChamado.dataset.status = dadosChamado.status;
+
+        novoChamado.className = "chamado-item " +
+            dadosChamado.status
+                .toLowerCase()
+                .replace(" ", "-")
+                .replace("í", "i");
+
+        atualizarBotaoStatus(botaoStatus, dadosChamado.status);
 
         salvarChamados();
         atualizarIndicadores();

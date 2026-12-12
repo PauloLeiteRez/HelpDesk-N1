@@ -313,6 +313,236 @@ input:focus, select:focus, textarea:focus {
     border-left: 5px solid #ffc107;
 }
 
-.concluído {
+.concluido {
     border-left: 5px solid #4caf50;
+}
+
+/* Melhorias visuais dos cartões de chamados */
+
+.chamado-item {
+    background: #111f33;
+    border: 1px solid #263b55;
+    border-left: 5px solid #2196f3;
+    border-radius: 16px;
+    padding: 20px;
+    margin-bottom: 18px;
+    line-height: 1.8;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.chamado-item:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.chamado-item strong {
+    display: block;
+    color: #ffffff;
+    font-size: 1.1rem;
+    margin-bottom: 8px;
+}
+
+/* Cores da lateral conforme o status */
+
+.chamado-item.aberto {
+    border-left-color: #2196f3;
+}
+
+.chamado-item.em-andamento {
+    border-left-color: #ffc107;
+}
+
+.chamado-item.concluido {
+    border-left-color: #4caf50;
+}
+
+/* ===== BOTÕES DE STATUS ===== */
+
+.botao-status {
+    margin: 12px 0 0;
+    padding: 10px 18px;
+    border: 1px solid transparent;
+    border-radius: 8px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.botao-status.aberto {
+    background: #1d4ed8;
+    color: #eff6ff;
+    border-color: #60a5fa;
+}
+
+.botao-status.em-andamento {
+    background: #a16207;
+    color: #fef3c7;
+    border-color: #facc15;
+}
+
+.botao-status.concluido {
+    background: #166534;
+    color: #dcfce7;
+    border-color: #4ade80;
+}
+/* ===== REFINAMENTO DOS BOTÕES DE STATUS ===== */
+
+.botao-status {
+    min-width: 190px;
+    padding: 12px 20px;
+    border-radius: 10px;
+    font-size: 13px;
+    letter-spacing: 0.4px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.18);
+}
+
+.botao-status:active {
+    transform: scale(0.97);
+}
+
+.botao-status:hover {
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.25);
+}
+
+.botao-status:hover {
+    filter: brightness(1.2);
+    transform: translateY(-2px);
+}
+
+/* ===== REFINAMENTO VISUAL DOS CHAMADOS ===== */
+
+#listaChamados .chamado-item {
+    background: #15243a;
+    border: 1px solid #2b405d;
+    border-left: 5px solid #38bdf8;
+    border-radius: 14px;
+    padding: 22px;
+    margin-bottom: 18px;
+    color: #e5edf8;
+    line-height: 2;
+    transition: all 0.25s ease;
+}
+
+#listaChamados .chamado-item:hover {
+    background: #192b43;
+    border-color: #456080;
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+}
+
+#listaChamados .chamado-item strong {
+    color: #ffffff;
+    font-size: 18px;
+    margin-bottom: 12px;
+}
+
+#listaChamados .chamado-item.aberto {
+    border-left-color: #38bdf8;
+}
+
+#listaChamados .chamado-item.em-andamento {
+    border-left-color: #facc15;
+}
+
+#listaChamados .chamado-item.concluido {
+    border-left-color: #4ade80;
+}
+
+/* ===== FORMULÁRIO: ACABAMENTO PROFISSIONAL ===== */
+
+#formChamado input,
+#formChamado select,
+#formChamado textarea {
+    margin-top: 10px;
+    margin-bottom: 18px;
+    min-height: 48px;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+#formChamado textarea {
+    min-height: 110px;
+    resize: vertical;
+}
+
+#formChamado input:hover,
+#formChamado select:hover,
+#formChamado textarea:hover {
+    border-color: #647f9e;
+}
+
+#formChamado button {
+    background: linear-gradient(135deg, #2563eb, #0284c7);
+    padding: 13px 24px;
+    border-radius: 9px;
+    font-size: 15px;
+    font-weight: 700;
+    transition: all 0.2s ease;
+}
+
+#formChamado button:hover {
+    filter: brightness(1.15);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 18px rgba(37, 99, 235, 0.25);
+}
+
+/* ===== INDICADORES DO PAINEL ===== */
+
+.indicador {
+    position: relative;
+    background: linear-gradient(145deg, #15263d, #111e30);
+    border: 1px solid #2b405d;
+    border-radius: 16px;
+    padding: 24px;
+    transition: all 0.25s ease;
+}
+
+.indicador:hover {
+    transform: translateY(-4px);
+    border-color: #38bdf8;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+.indicador span {
+    color: #a8bad0;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 0.3px;
+}
+
+.indicador strong {
+    display: block;
+    color: #38bdf8;
+    font-size: 34px;
+    font-weight: 800;
+    margin-top: 8px;
+}
+
+/* ===== CABEÇALHO: ACABAMENTO PROFISSIONAL ===== */
+
+.topo-painel {
+    padding: 28px 32px;
+    background: linear-gradient(135deg, #142943, #0d1b2e);
+    border: 1px solid #2b405d;
+    border-radius: 16px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+}
+
+.topo-painel h1 {
+    font-size: 30px;
+    letter-spacing: 2px;
+    margin-bottom: 8px;
+}
+
+.topo-painel p {
+    color: #94a9c3;
+    font-size: 12px;
+    letter-spacing: 2px;
+    font-weight: 600;
+}
+
+.status-sistema {
+    color: #4ade80;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1px;
 }
