@@ -34,7 +34,7 @@ O projeto possui uma interface web e uma API backend desenvolvidas separadamente
 
 ### API backend
 - Cadastro de chamados técnicos.
-- Consulta de chamados.
+- Consulta de chamados técnicos.
 - Filtros por status e categoria.
 - Ordenação crescente e decrescente.
 - Paginação dos resultados.
