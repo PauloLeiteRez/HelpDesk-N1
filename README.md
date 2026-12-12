@@ -78,20 +78,38 @@ HelpDesk-N1/
 
 ### Backend
 
-1. Abra o terminal na pasta principal do projeto.
-2. Ative o ambiente virtual:
+1. Abra a pasta do projeto no Visual Studio Code.
+2. Abra o terminal na pasta principal do projeto.
+3. Crie o ambiente virtual:
+
+```powershell
+py -m venv .venv
+```
+
+4. Libere a execução dos scripts no PowerShell:
+
+```powershell
+Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+```
+5. Ative o ambiente virtual:
 
 ```powershell
 .\.venv\Scripts\Activate.ps1
 ```
 
-3. Inicie o servidor:
+6. Instale as dependências:
+
+```powershell
+py -m pip install fastapi uvicorn pytest
+```
+
+7. Inicie o servidor:
 
 ```powershell
 py -m uvicorn app.main:app --reload --app-dir backend
 ```
 
-4. Acesse a documentação interativa da API:
+8. Acesse a documentação interativa da API:
 
 http://127.0.0.1:8000/docs
 
